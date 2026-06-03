@@ -1,7 +1,7 @@
 # Algomon-Smart-Contract
 
 
-### Overviews
+### Overview
 
 This is a Blockchain-Based Game or Dapp game developed using Algorand's Pyteal, a smart contract language. The game utilizes Pyteal's global and local states to store necessary values for gameplay. Players can explore a virtual map and engage in the challenge of capturing monsters.
 
